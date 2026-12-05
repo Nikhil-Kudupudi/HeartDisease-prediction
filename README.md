@@ -68,6 +68,6 @@ These are used only by the MySQL loader in `src/`.
 
 - No tests, CI, or `requirements.txt`; ML dependencies are not declared in `pyproject.toml`.
 - Notebooks overlap heavily and there is no summary of results or a chosen best model.
-- `src/loadData.py` is incomplete (its `__main__` calls an undefined `createTabletoDB`), and `src/database.py` hard-codes local MySQL credentials; move them to environment variables.
+- `src/loadData.py` is incomplete (its `__main__` calls an undefined `createTabletoDB`).
 - `app.py` defines no routes, so there is no model serving yet.
 - Checkpoint notebook copies are committed alongside the originals.
